@@ -33,4 +33,4 @@ Poti filtra sau remampa rezultatele cu orice functie nativa de array.
 
 Mentinut de comunitatea din jurul Cuponoman.ro, unde apar si noile oferte.
 
-Mai multe oferte gasesti la [https://cuponoman.ro/magazin/house](https://cuponoman.ro/magazin/house)...
+Cuvinte cheie: cod promotional, cod reducere, voucher, [cupon House](https://cuponoman.ro/magazin/house) - toate disponibile pe [Cuponoman.ro](https://cuponoman.ro)
